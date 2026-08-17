@@ -1,0 +1,115 @@
+@import url("https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Merriweather:wght@700;900&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 40 33% 98%;
+    --foreground: 25 30% 15%;
+    --card: 0 0% 100%;
+    --card-foreground: 25 30% 15%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 25 30% 15%;
+    --primary: 9 75% 45%;
+    --primary-foreground: 40 40% 98%;
+    --secondary: 40 35% 92%;
+    --secondary-foreground: 25 30% 15%;
+    --muted: 40 25% 94%;
+    --muted-foreground: 25 15% 40%;
+    --accent: 38 80% 55%;
+    --accent-foreground: 25 30% 15%;
+    --destructive: 0 75% 50%;
+    --destructive-foreground: 40 40% 98%;
+    --border: 35 25% 88%;
+    --input: 35 25% 88%;
+    --ring: 9 75% 45%;
+    --radius: 0.75rem;
+  }
+  .dark {
+    --background: 25 30% 8%;
+    --foreground: 40 40% 96%;
+    --card: 25 30% 10%;
+    --card-foreground: 40 40% 96%;
+    --popover: 25 30% 10%;
+    --popover-foreground: 40 40% 96%;
+    --primary: 9 75% 50%;
+    --primary-foreground: 40 40% 98%;
+    --secondary: 25 20% 18%;
+    --secondary-foreground: 40 40% 96%;
+    --muted: 25 20% 16%;
+    --muted-foreground: 40 15% 65%;
+    --accent: 38 70% 50%;
+    --accent-foreground: 40 40% 98%;
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 40 40% 98%;
+    --border: 25 20% 20%;
+    --input: 25 20% 20%;
+    --ring: 9 75% 50%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+    font-family: "Be Vietnam Pro", system-ui, sans-serif;
+  }
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: "Merriweather", Georgia, serif;
+  }
+}
+
+@layer utilities {
+  .font-display {
+    font-family: "Merriweather", Georgia, serif;
+  }
+  .text-balance {
+    text-wrap: balance;
+  }
+}
+
+@keyframes fade-in-up {
+  from {
+    opacity: 0;
+    transform: translateY(24px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fade-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+.animate-fade-in-up {
+  animation: fade-in-up 0.7s ease-out both;
+}
+
+.animate-fade-in {
+  animation: fade-in 0.8s ease-out both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-fade-in-up,
+  .animate-fade-in {
+    animation: none;
+  }
+}
